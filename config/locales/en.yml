@@ -1,0 +1,8 @@
+en:
+  activerecord:
+    attributes:
+      task:
+        status:
+          pending: "Pending"
+          in_progress: "In Progress"
+          completed: "Completed"
